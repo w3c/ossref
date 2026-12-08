@@ -1,0 +1,8 @@
+name: r2epub
+repository: https://github.com/iherman/r2epub
+licenses:
+  - W3C-20150513
+purposes:
+  - library
+categories:
+  - tool
