@@ -912,6 +912,18 @@
       "purposes": ["tests"],
       "categories": ["adoption"]
     },
+    "r2epub": {
+      "name": "r2epub",
+      "description": "ReSpec to EPUB",
+      "description_html": "ReSpec to EPUB",
+      "homepage": "https://iherman.github.io/r2epub/",
+      "repository": "https://github.com/iherman/r2epub",
+      "owner": "iherman",
+      "licenses": ["W3C-20150513"],
+      "status": "active",
+      "purposes": ["library"],
+      "categories": ["tool"]
+    },
     "rdf-tests": {
       "name": "rdf-tests",
       "description": "Repository for the RDF Tests Community Group",
